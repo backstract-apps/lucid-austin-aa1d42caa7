@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: lucid-austin-aa1d42caa7-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: lucid-austin-aa1d42caa7
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
